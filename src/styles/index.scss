@@ -1,0 +1,48 @@
+@use './_variables.scss' as *;
+@use './_mixins.scss' as *;
+@use './_responsive.scss' as *;
+@use './themes/_light.scss';
+@use './themes/_dark.scss';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background-color: var(--app-bg, $background-color);
+  color: var(--app-text-primary, $text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.card-shadow {
+  @include card-shadow;
+}
+
+.only-desktop {
+  @include respond-to(mobile) {
+    display: none !important;
+  }
+}
+
+.only-mobile {
+  display: none !important;
+
+  @include respond-to(mobile) {
+    display: block !important;
+  }
+}

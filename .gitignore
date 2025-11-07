@@ -1,0 +1,72 @@
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+.env
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+*.iml
+.idea/
+
+# C/C++
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+
+# Rust
+target/
+Cargo.lock
+
+# Go
+bin/
+vendor/
+
+# PHP
+vendor/
+composer.lock
+
+# 前端构建输出
+dist/
+build/
+.cache/
+*.log
+
+# VSCode
+.vscode/
+.history/
+
+# IntelliJ / JetBrains
+.idea/
+*.iml
+
+# macOS / Linux 临时文件
+*.swp
+*.swo
+*.bak
+*~
+
+# 其他
+logs/
+tmp/
+coverage/
